@@ -1,0 +1,17 @@
+{
+  "name": "dev-workflow-agent",
+  "displayName": "Software Development Workflow Agent",
+  "version": "1.0.0",
+  "description": "A senior software engineering orchestration agent. Helps with requirements, architecture, code review, testing, debugging, documentation, and release planning across the full SDLC.",
+  "author": "Meenachi-sundaram-M",
+  "keywords": [
+    "development",
+    "architecture",
+    "code-review",
+    "testing",
+    "debugging",
+    "sdlc",
+    "devops",
+    "documentation"
+  ]
+}
